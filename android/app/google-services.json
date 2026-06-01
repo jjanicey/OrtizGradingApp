@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "481786821906",
+    "firebase_url": "https://altivo-b4fc4-default-rtdb.firebaseio.com",
+    "project_id": "altivo-b4fc4",
+    "storage_bucket": "altivo-b4fc4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:481786821906:android:4ccbaec6d8587e9af847cb",
+        "android_client_info": {
+          "package_name": "com.Ortiz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKSIjBI8wwu49JvU-Vllo0zvxuOFUHmEk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:481786821906:android:1b1acb86c4912c9cf847cb",
+        "android_client_info": {
+          "package_name": "com.example.altivo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKSIjBI8wwu49JvU-Vllo0zvxuOFUHmEk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
